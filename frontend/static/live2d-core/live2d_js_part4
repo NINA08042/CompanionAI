@@ -1,0 +1,3 @@
+;  // Model Y position. This usually needs adjustment after changing the model.
+_i.rotation=Math.PI;_i.skew.x=Math.PI;// No changes required.
+_i.scale.set(.

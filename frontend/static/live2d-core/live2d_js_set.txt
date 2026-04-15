@@ -1,0 +1,11 @@
+[Model path]
+hiyori_free_t08/hiyori_free_t08.model3.json
+
+[Model X position]
+625
+
+[Model Y position]
+-25
+
+[Model scale]
+15

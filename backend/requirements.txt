@@ -1,0 +1,28 @@
+flask==2.3.2
+werkzeug>=2.3,<3
+pymongo==4.5.0
+python-dotenv==1.0.0
+flask-cors==4.0.0
+
+passlib==1.7.4
+bcrypt==4.0.1
+gunicorn==20.1.0
+
+# OpenAI-compatible client used for the Volcano Ark text LLM
+openai>=1.0.0
+email-validator>=2.0.0
+
+# Dependencies for the retrieval-augmented generation pipeline
+langchain>=0.1.0
+langchain-community>=0.0.10
+chromadb>=0.4.22
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+tiktoken>=0.5.2
+sentence-transformers>=2.2.0
+
+# Async HTTP client used by the avatar service
+aiohttp>=3.9.0
+httpx>=0.27.0
+edge-tts>=6.1.12
+pytest>=8.0.0
