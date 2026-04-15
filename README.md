@@ -1,53 +1,66 @@
+````md
 # CompanionAI
 
-这个 README 面向以下场景：
+This README is intended for the following scenario:
 
-- 你已经拿到了项目代码压缩包
-- 你已经拿到了可直接使用的 `backend/.env`
+- You already have the project code archive  
+- You already have a ready-to-use `backend/.env` file  
 
-你只需要按下面步骤操作。
+You only need to follow the steps below.
 
-## 1. 解压项目
+---
 
-把压缩包解压到本地，进入项目目录。
+## 1. Extract the Project
 
-## 2. 放好 `.env`
+Unzip the archive to your local machine and enter the project directory.
 
-把我提供的 `.env` 文件放到：
+---
+
+## 2. Place the `.env` File
+
+Put the provided `.env` file into:
 
 ```bash
 backend/.env
-```
+````
 
-如果目录里已经有这个文件，直接覆盖即可。
+If the file already exists, simply overwrite it.
 
-## 3. 安装必须的软件
+---
 
-先确保电脑上已经安装：
+## 3. Install Required Software
 
-- Python 3.11
-- Node.js 和 npm
-- MongoDB
+Make sure your computer has the following installed:
 
-## 4. 启动 MongoDB
+* Python 3.11
+* Node.js and npm
+* MongoDB
 
-如果你本机已经装好了 MongoDB，先把它启动。
+---
 
-如果你用 Docker，可以执行：
+## 4. Start MongoDB
+
+If MongoDB is already installed locally, start it first.
+
+If you use Docker, run:
 
 ```bash
 docker run -d --name companionai-mongo -p 27017:27017 mongo:7
 ```
 
-## 5. 打开终端，进入项目目录
+---
 
-例如：
+## 5. Open Terminal and Enter Project Directory
+
+For example:
 
 ```bash
-cd /你的项目目录/CompanionAI
+cd /your/project/path/CompanionAI
 ```
 
-## 6. 创建 Python 运行环境并安装依赖
+---
+
+## 6. Create Python Environment and Install Dependencies
 
 ```bash
 python3.11 -m venv .backend-run-venv
@@ -56,7 +69,9 @@ python -m pip install --upgrade pip
 pip install -r backend/requirements.txt
 ```
 
-## 7. 安装前端依赖
+---
+
+## 7. Install Frontend Dependencies
 
 ```bash
 cd frontend/live2d-widget
@@ -64,56 +79,72 @@ npm install
 cd ../..
 ```
 
-## 8. 启动项目
+---
 
-命令行启动：
+## 8. Start the Project
+
+Run in terminal:
 
 ```bash
 ./scripts/start_local.sh
 ```
 
-如果你是 macOS，也可以直接双击：
+If you are using macOS, you can also double-click:
 
-- [启动助手.command](/Users/xixi/GitSource/work/启动助手.command)
+* `启动助手.command`
 
-## 9. 打开网页
+---
 
-启动成功后，访问：
+## 9. Open in Browser
 
-- `http://127.0.0.1:5001/`
+After successful startup, visit:
 
-## 常见问题
+```
+http://127.0.0.1:5001/
+```
 
-### 提示“未找到 backend/.env”
+---
 
-说明 `.env` 没放对位置。  
-请确认文件路径是：
+## Common Issues
+
+### “backend/.env not found”
+
+The `.env` file is not in the correct location.
+Make sure the path is:
 
 ```bash
 backend/.env
 ```
 
-### 提示“未找到 Python 运行环境”
+---
 
-说明第 6 步还没完成。  
-重新执行第 6 步。
+### “Python environment not found”
 
-### 提示“未检测到 npm”
+Step 6 has not been completed.
+Re-run Step 6.
 
-说明电脑还没安装 Node.js。  
-安装后重新执行第 7 步。
+---
 
-### 提示“MongoDB 未就绪”
+### “npm not detected”
 
-说明 MongoDB 没启动。  
-先启动 MongoDB，再重新执行第 8 步。
+Node.js is not installed.
+Install it and re-run Step 7.
 
-## 最短版
+---
 
-如果你已经装好了 Python、Node.js、MongoDB，并且已经拿到了 `.env`，那就只做这几步：
+### “MongoDB not ready”
+
+MongoDB is not running.
+Start MongoDB first, then re-run Step 8.
+
+---
+
+## Minimal Version
+
+If Python, Node.js, MongoDB are already installed and you have the `.env` file, just run:
 
 ```bash
-cd /你的项目目录/CompanionAI
+cd /your/project/path/CompanionAI
 python3.11 -m venv .backend-run-venv
 source .backend-run-venv/bin/activate
 pip install -r backend/requirements.txt
@@ -121,8 +152,11 @@ cd frontend/live2d-widget && npm install && cd ../..
 ./scripts/start_local.sh
 ```
 
-然后打开：
+Then open:
 
-```bash
+```
 http://127.0.0.1:5001/
+```
+
+```
 ```
